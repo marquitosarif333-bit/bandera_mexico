@@ -1,0 +1,122 @@
+<html>
+<head>
+    <script src="https://aframe.io/releases/1.4.0/aframe.min.js"></script>
+</head>
+
+<body>
+    <a-scene background="color: skyblue">
+
+        <!-- Piso -->
+        <a-plane position="0 0 -5"
+                 rotation="-90 0 0"
+                 width="30"
+                 height="30"
+                 color="green">
+        </a-plane>
+
+        <!-- Escaleras tipo Mario Bros -->
+        <a-box position="0 0.5 -5" color="#A0522D" width="1" height="1" depth="1"></a-box>
+        <a-box position="1 1 -5" color="#A0522D" width="1" height="2" depth="1"></a-box>
+        <a-box position="2 1.5 -5" color="#A0522D" width="1" height="3" depth="1"></a-box>
+        <a-box position="3 2 -5" color="#A0522D" width="1" height="4" depth="1"></a-box>
+        <a-box position="4 2.5 -5" color="#A0522D" width="1" height="5" depth="1"></a-box>
+        <a-box position="5 3 -5" color="#A0522D" width="1" height="6" depth="1"></a-box>
+
+        <!-- Poste de la bandera -->
+        <a-cylinder
+            position="6.5 5 -5"
+            radius="0.05"
+            height="5"
+            color="gray">
+        </a-cylinder>
+
+        <!-- Bandera de México -->
+        <a-entity
+            position="6.8 6 -5"
+            animation="property: rotation;
+                       from: 0 -8 0;
+                       to: 0 8 0;
+                       dir: alternate;
+                       dur: 700;
+                       loop: true">
+
+            <a-box position="0 0 0"
+                   width="0.5"
+                   height="1"
+                   depth="0.02"
+                   color="green">
+            </a-box>
+
+            <a-box position="0.5 0 0"
+                   width="0.5"
+                   height="1"
+                   depth="0.02"
+                   color="white">
+            </a-box>
+
+            <a-box position="1 0 0"
+                   width="0.5"
+                   height="1"
+                   depth="0.02"
+                   color="red">
+            </a-box>
+
+        </a-entity>
+
+        <!-- Texto VIVA -->
+        <a-text
+            value="VIVA"
+            position="1.5 8 -5"
+            align="center"
+            color="green"
+            width="10"
+            side="double"
+            animation="property: rotation;
+                       to: 0 360 0;
+                       dur: 5000;
+                       loop: true">
+        </a-text>
+
+        <!-- Texto MEXICO -->
+        <a-text
+            value="MEXICO"
+            position="5 8 -5"
+            align="center"
+            color="red"
+            width="10"
+            side="double"
+            animation="property: rotation;
+                       to: 0 -360 0;
+                       dur: 5000;
+                       loop: true">
+        </a-text>
+
+        <!-- Texto Orgullo Mexicano -->
+        <a-text
+            value="ORGULLO MEXICANO"
+            position="3.5 7 -5"
+            align="center"
+            color="#FFD700"
+            width="12"
+            side="double"
+            animation="property: position;
+                       from: 3.5 7 -5;
+                       to: 3.5 7.3 -5;
+                       dir: alternate;
+                       dur: 1200;
+                       loop: true">
+        </a-text>
+
+        <!-- Sol -->
+        <a-sphere
+            position="-10 12 -15"
+            radius="2"
+            color="yellow">
+        </a-sphere>
+
+        <!-- Cámara -->
+        <a-camera position="0 4 12"></a-camera>
+
+    </a-scene>
+</body>
+</html>
